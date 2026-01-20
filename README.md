@@ -119,5 +119,5 @@ Este sitio web proporciona acceso a todos los recursos del curso, incluyendo:
 
 Una vez configurado GitHub Pages, tu sitio estará disponible en:
 ```
-https://TU-USUARIO.github.io/NOMBRE-REPOSITORIO/
+https://juanes1203.github.io/recursos-isis2007-2026-01/
 ```
