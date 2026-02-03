@@ -90,7 +90,7 @@ Este sitio web proporciona acceso a todos los recursos del curso, incluyendo:
 │   ├── 2.Tips for Ideas.pdf
 │   ├── 3.How to pitch your company - Y Combinator.pdf
 │   ├── 4.How to design a better pitch deck - Y Combinator.pdf
-│   ├── 5.Monetization.pdf
+│   ├── Monetization 2.pdf
 │   ├── 6.VC funding vs Bootstrapping.pdf
 │   ├── 7.Charla UIUX v2.0.pdf
 │   ├── 8.Propiedad intelectual en PMC.pdf
